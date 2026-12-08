@@ -19,8 +19,8 @@ The ranking is intended to support recruiter review. A score is not a hiring dec
 ## Repository contents
 
 - `Ai resume ranking.pptx` — project presentation and demo overview
-- `AI-Resume ranking report.pdf` — project report
-- `AI-Resume ranking synopsis.pdf` — project synopsis
+- `Ai-Resume ranking report.pdf` — project report
+- `Ai-Resume ranking synopsis.pdf` — project synopsis
 
 ## Demo
 
